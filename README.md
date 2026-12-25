@@ -97,6 +97,14 @@ Then start Grok Build and ask the Galley skill to set up the repository:
 /galley Set up Galley for this repository.
 ```
 
+Antigravity CLI
+
+```sh
+agy plugin install https://github.com/shinpr/galley/tree/main/plugins/galley
+```
+
+Start `agy` in your repository and ask the Galley skill to set it up.
+
 ## First Task
 
 After setup, start with a small, reviewable task in an existing repository.
@@ -123,7 +131,7 @@ The skill will inspect the repository, draft a task file, show the acceptance cr
 
 ## Skill Workflow
 
-The Galley plugin packages one Agent Skill for Claude Code, Codex, and Grok Build. The skill is the recommended path for setup and task authoring because it handles the pieces that are easy to get wrong by hand:
+The Galley plugin packages one Agent Skill for Claude Code, Codex, Grok Build, and Antigravity CLI. The skill is the recommended path for setup and task authoring because it handles the pieces that are easy to get wrong by hand:
 
 - repository setup, CLI checks, and profile paths
 - task YAML drafting and validation
